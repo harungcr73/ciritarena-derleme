@@ -10,7 +10,7 @@ import glob, hashlib, json, os, sys, time, traceback
 import jwt, requests
 
 HOST = "https://api.appstoreconnect.apple.com"
-VERSION = "1.1.0"
+VERSION = "1.1.1"
 WN = {}  # ilk sürümde güncelleme notu olmaz
 BUNDLE = os.environ["BUNDLE_ID"]
 ASSETS = os.environ.get("ASSETS", "assets")
@@ -288,7 +288,7 @@ NOT = """1. Purpose: Cirit Arena is a 3D arena game about cirit, the traditional
 
 4. Safety in rooms: messages and names pass through a profanity filter. Tap a player in the room or in the in-match player list to Mute, Block or Report. The host can remove a player. Reports go to harunge53@gmail.com and are reviewed by the developer.
 
-5. External services: devices connect to each other directly (WebRTC). A PeerJS connection server and public STUN servers of Google and Cloudflare introduce the devices. No analytics, ads or AI services.
+5. External services: devices connect to each other directly (WebRTC). Our own room server (hosted on Cloudflare) and public STUN servers of Google and Cloudflare introduce the devices. No analytics, ads or AI services.
 
 6. In-App Purchase: none. The gold in the game is earned only by playing.
 
